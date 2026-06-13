@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+*.md
+.env
+.env.*
+backend/venv
+backend/__pycache__
+backend/notreen.db
+backend/data
+.cursor
+terminals
+
+# Исходный GIF (~137 МБ) — не коммитить, используйте video.mp4
+public/video.gif
